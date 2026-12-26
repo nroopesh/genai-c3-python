@@ -1,6 +1,6 @@
-import calculator.arithematic_calculator as arithematic_calculator
+import calculator.arithematic as arithematic
 
-print(arithematic_calculator.addThese(10, 20))
+print(arithematic.addThese(10, 20))
 
 # from bank import account as b
 # print(b.deposit(100))
